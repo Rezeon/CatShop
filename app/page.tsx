@@ -86,9 +86,9 @@ export default function Page() {
   );
 
   return (
-    <div className="flex flex-1 flex-col gap-4 p-4">
+    <div className="flex h-auto flex-1 flex-col gap-4 p-4">
       <AdsProduct />
-      <div className="w-full flex justify-between">
+      <div className="w-full h-[] flex justify-between">
         <Label className="font-bold text-3xl">Clothes</Label>
         <Link href="/category/baju" className="text-gray-500 font-semibold text-lg hover:underline font-mono">view</Link>
       </div>
@@ -114,13 +114,13 @@ export default function Page() {
         <Label className="font-bold text-3xl">Hat</Label>
         <Link href="/category/topi" className="text-gray-500 font-semibold text-lg hover:underline font-mono">view</Link>
       </div>
-      <ScrollArea className="w-full" >
+      <ScrollArea className="w-full " >
         <div className="flex gap-4 w-max font-sans p-4">
           <PreviewProduct products={topiCategory?.products ?? []} />
         </div>
         <ScrollBar className="" orientation="horizontal" />
       </ScrollArea>
-      <div className="flex justify-center flex-col w-full h-1/4 p-4 md:p-8 lg:p-10">
+      <div className="flex justify-center flex-col w-full  p-4 md:p-8 lg:p-10">
         <div className="flex flex-col gap-6 w-full p-4">
           <Label className=" font-bold text-2xl " >Cat-Shop.</Label>
           <p className="text-sm font-medium text-gray-400" >At Klothink, we breathe life into fashion, blending creativity with commitment. Our journey is fueled by a dedication to delivering unparalleled style and quality. Join us in redefining fashion and embracing a community where every purchase tells a story.</p>

@@ -18,7 +18,7 @@ const variantPrevew = cva(
     variants: {
       variant: {
         scrl: "flex gap-4 w-max font-sans",
-        gidr: "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 font-sans"
+        gidr: "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 m-1 font-sans"
       }
     },
     defaultVariants: {
@@ -85,9 +85,9 @@ export default function PreviewProduct({
         return (
           <div
             key={prod.id}
-            className="w-[200px] min-w-[200px] shadow hover:shadow-lg transition overflow-hidden bg-white flex flex-col gap-1"
+            className=" min-w-[300px] max-w-[300px] md:min-w-[200px] md:max-w-[200px] shadow hover:shadow-lg transition overflow-hidden bg-white flex flex-col gap-1"
           >
-            <div className="relative w-full h-[200px]">
+            <div className="relative w-full aspect-square">
               <Image
                 src={prod.image || "/placeholder.jpg"}
                 alt={prod.slug}
@@ -125,7 +125,7 @@ export default function PreviewProduct({
                 ) : (
                   <div className="flex gap-2">
                     <Button
-                      className="w-[40%] h-8 rounded-none font-sans text-[12px]"
+                      className="w-[70%] md:w-[40%] h-8 rounded-none font-sans text-[12px]"
                       variant="vancy"
                       size="default"
                       onClick={() => handleGoPrev(prod.id)}
